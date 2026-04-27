@@ -1,0 +1,25 @@
+
+{
+  "name": "my-plugins",
+  "owner": {
+    "name": "Your Team Name",
+    "email": "yourteam@example.com"
+  },
+  "description": "Claude Code plugin marketplace — shared agents, skills, commands, and hooks for your engineering teams",
+  "plugins": [
+    {
+      "name": "example-backend",
+      "source": "./plugins/example/backend",
+      "description": "Example plugin showing all patterns: skill, agent, command, and hook",
+      "category": "backend",
+      "keywords": ["example", "template", "getting-started"]
+    },
+    {
+      "name": "my-team-backend",
+      "source": "./plugins/my-team/backend",
+      "description": "TODO: describe what your team's plugin provides",
+      "category": "backend",
+      "keywords": ["my-team"]
+    }
+  ]
+}

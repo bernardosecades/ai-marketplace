@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "description": "Runs golangci-lint on staged Go files before git commit",
+            "command": "bash -c 'if echo \"$TOOL_INPUT\" | grep -qE \"git commit\"; then changed_go=$(git diff --cached --name-only --diff-filter=ACM | grep \"\\.go$\" || true); if [ -n \"$changed_go\" ] && command -v golangci-lint &>/dev/null; then golangci-lint run $changed_go || { echo \"Go lint failed. Fix issues before committing.\"; exit 1; }; fi; fi'"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "example-backend",
+  "description": "Example plugin showing all plugin primitives: skill, agent, command, and hook",
+  "version": "0.1.0",
+  "author": { "name": "Example Team" }
+}
